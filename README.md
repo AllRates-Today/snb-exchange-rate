@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Swiss National Bank — 30 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Swiss National Bank — 30 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| ARS | CHF | monthly_average | 0.00054 |
-| AUD | CHF | monthly_average | 0.57902 |
-| BRL | CHF | monthly_average | 0.1622793 |
-| CAD | CHF | monthly_average | 0.58594 |
-| CNY | CHF | monthly_average | 0.1239238 |
-| CZK | CHF | monthly_average | 0.0381034 |
-| DKK | CHF | monthly_average | 0.1242075 |
-| EUR | CHF | monthly_average | 0.92841 |
-| EUR | CHF | reference | 0.9162 |
-| GBP | CHF | monthly_average | 1.10132 |
-| GBP | CHF | reference | 1.0977 |
-| HKD | CHF | monthly_average | 0.1055934 |
-| HUF | CHF | monthly_average | 0.0025388 |
-| JPY | CHF | monthly_average | 0.0052475 |
-| JPY | CHF | reference | 0.005252 |
-| KRW | CHF | monthly_average | 0.0006201 |
-| MXN | CHF | monthly_average | 0.044981 |
-| MYR | CHF | monthly_average | 0.2029725 |
-| NOK | CHF | monthly_average | 0.0875863 |
-| NZD | CHF | monthly_average | 0.46691 |
-| PLN | CHF | monthly_average | 0.2118982 |
-| RUB | CHF | monthly_average | 0.00999 |
-| SEK | CHF | monthly_average | 0.0832035 |
-| SGD | CHF | monthly_average | 0.64738 |
-| THB | CHF | monthly_average | 0.0246288 |
-| TRY | CHF | monthly_average | 0.0167452 |
-| USD | CHF | monthly_average | 0.82854 |
-| USD | CHF | reference | 0.8392 |
-| XDR | CHF | monthly_average | 1.12241 |
-| ZAR | CHF | monthly_average | 0.05003 |
+| ARS | CHF | monthly_average | 0.00053 |
+| AUD | CHF | monthly_average | 0.56405 |
+| BRL | CHF | monthly_average | 0.1467809 |
+| CAD | CHF | monthly_average | 0.58551 |
+| CNY | CHF | monthly_average | 0.1246694 |
+| CZK | CHF | monthly_average | 0.0377116 |
+| DKK | CHF | monthly_average | 0.1230533 |
+| EUR | CHF | monthly_average | 0.91978 |
+| EUR | CHF | reference | 0.9223 |
+| GBP | CHF | monthly_average | 1.10098 |
+| GBP | CHF | reference | 1.1052 |
+| HKD | CHF | monthly_average | 0.105989 |
+| HUF | CHF | monthly_average | 0.0025064 |
+| JPY | CHF | monthly_average | 0.0052276 |
+| JPY | CHF | reference | 0.005264 |
+| KRW | CHF | monthly_average | 0.0006209 |
+| MXN | CHF | monthly_average | 0.0440541 |
+| MYR | CHF | monthly_average | 0.2031566 |
+| NOK | CHF | monthly_average | 0.0868488 |
+| NZD | CHF | monthly_average | 0.46032 |
+| PLN | CHF | monthly_average | 0.2078768 |
+| RUB | CHF | monthly_average | 0.01011 |
+| SEK | CHF | monthly_average | 0.0828858 |
+| SGD | CHF | monthly_average | 0.64653 |
+| THB | CHF | monthly_average | 0.0245937 |
+| TRY | CHF | monthly_average | 0.0164982 |
+| USD | CHF | monthly_average | 0.83117 |
+| USD | CHF | reference | 0.8491 |
+| XDR | CHF | monthly_average | 1.12129 |
+| ZAR | CHF | monthly_average | 0.04902 |
 
 </details>
 
