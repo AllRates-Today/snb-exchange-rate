@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Swiss National Bank — 30 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by Swiss National Bank — 30 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -44,13 +44,13 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | CZK | CHF | monthly_average | 0.0377116 |
 | DKK | CHF | monthly_average | 0.1230533 |
 | EUR | CHF | monthly_average | 0.91978 |
-| EUR | CHF | reference | 0.9239 |
+| EUR | CHF | reference | 0.9225 |
 | GBP | CHF | monthly_average | 1.10098 |
-| GBP | CHF | reference | 1.1037 |
+| GBP | CHF | reference | 1.1059 |
 | HKD | CHF | monthly_average | 0.105989 |
 | HUF | CHF | monthly_average | 0.0025064 |
 | JPY | CHF | monthly_average | 0.0052276 |
-| JPY | CHF | reference | 0.005308 |
+| JPY | CHF | reference | 0.005313 |
 | KRW | CHF | monthly_average | 0.0006209 |
 | MXN | CHF | monthly_average | 0.0440541 |
 | MYR | CHF | monthly_average | 0.2031566 |
