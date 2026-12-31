@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Swiss National Bank — 30 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Swiss National Bank — 30 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -44,13 +44,13 @@ The image is rendered live, so it follows the central bank's publications on npm
 | CZK | CHF | monthly_average | 0.0377116 |
 | DKK | CHF | monthly_average | 0.1230533 |
 | EUR | CHF | monthly_average | 0.91978 |
-| EUR | CHF | reference | 0.9206 |
+| EUR | CHF | reference | 0.9244 |
 | GBP | CHF | monthly_average | 1.10098 |
-| GBP | CHF | reference | 1.1027 |
+| GBP | CHF | reference | 1.1091 |
 | HKD | CHF | monthly_average | 0.105989 |
 | HUF | CHF | monthly_average | 0.0025064 |
 | JPY | CHF | monthly_average | 0.0052276 |
-| JPY | CHF | reference | 0.005341 |
+| JPY | CHF | reference | 0.005364 |
 | KRW | CHF | monthly_average | 0.0006209 |
 | MXN | CHF | monthly_average | 0.0440541 |
 | MYR | CHF | monthly_average | 0.2031566 |
@@ -63,7 +63,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 | THB | CHF | monthly_average | 0.0245937 |
 | TRY | CHF | monthly_average | 0.0164982 |
 | USD | CHF | monthly_average | 0.83117 |
-| USD | CHF | reference | 0.8677 |
+| USD | CHF | reference | 0.8718 |
 | XDR | CHF | monthly_average | 1.12129 |
 | ZAR | CHF | monthly_average | 0.04902 |
 
